@@ -1,5 +1,5 @@
 [RA Progress](https://docs.google.com/spreadsheets/d/1YxS9WAKg4g9jOUa6Pc-tqsGt6vYgJhjGDk2BI0KE9nk/edit?gid=0#gid=0)
 
 Research fields:
-+ [Night Patrol]()
-+ [Pediatric Patient Anxiety Relief]()
++ [Night Round](https://docs.google.com/document/d/1-8SsyMtCMEMq4XJQIgi3BiMssvXdbdJ3dYaNEphvbDc/edit?tab=t.0)
++ [Pediatric Patient Anxiety Relief](https://docs.google.com/document/d/1IIbloSEjXaoBisFf0vzBPif6dv-k9igVqbPifCBg99c/edit?tab=t.0)

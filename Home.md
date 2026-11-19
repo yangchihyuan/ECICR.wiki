@@ -8,5 +8,6 @@ Tasks
 Proposal and ORK
 + [Google Slides](https://docs.google.com/presentation/d/1jaD_gpt5i9Z9SifDIEyV8EOxskWh73Ebuwz40sJnkKg/edit?slide=id.p#slide=id.p)
 
-Introduction to the ward environment
-+ [Children's Building 8F](https://docs.google.com/document/d/1SUgrkcdgmkQsobAqJNvnBIIL3W84buO86KNoeoROYrQ/edit?usp=sharing)
+Robot's introduction to the floor (CGMH Linkou Branch, Children's Building 8F)
++ [PPTX, played on the robot](https://docs.google.com/presentation/d/1I97t1zxXeREWXr5S43Vs9giVVBG-GSCF/edit?usp=sharing&ouid=103146604246884242212&rtpof=true&sd=true)
++ [Google Docs, read by developers](https://docs.google.com/document/d/1SUgrkcdgmkQsobAqJNvnBIIL3W84buO86KNoeoROYrQ/edit?usp=sharing)

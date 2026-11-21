@@ -5,7 +5,7 @@ Tasks
 + [Memories and Life stories](https://docs.google.com/document/d/1wh3GjdDZR6g81JXWw8wm94rV_Uc040jUgfAyAy0luZA/edit?tab=t.0)
 + [Night Round](https://docs.google.com/document/d/1-8SsyMtCMEMq4XJQIgi3BiMssvXdbdJ3dYaNEphvbDc/edit?tab=t.0)
 
-Proposal and ORK
+Tasks and ORK for each year
 + [Google Slides](https://docs.google.com/presentation/d/1jaD_gpt5i9Z9SifDIEyV8EOxskWh73Ebuwz40sJnkKg/edit?slide=id.p#slide=id.p)
 
 Robot's introduction to the floor (CGMH Linkou Branch, Children's Building 8F)

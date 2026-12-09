@@ -4,7 +4,7 @@ RA Progress
 
 Tasks
 + [Pediatric Patient Anxiety Relief](https://docs.google.com/document/d/1IIbloSEjXaoBisFf0vzBPif6dv-k9igVqbPifCBg99c/edit?tab=t.0)
-+ [Memories and Life stories](https://docs.google.com/document/d/1wh3GjdDZR6g81JXWw8wm94rV_Uc040jUgfAyAy0luZA/edit?tab=t.0)
++ [Memories and Life Stories](https://docs.google.com/document/d/1wh3GjdDZR6g81JXWw8wm94rV_Uc040jUgfAyAy0luZA/edit?tab=t.0)
 + [Night Round](https://docs.google.com/document/d/1-8SsyMtCMEMq4XJQIgi3BiMssvXdbdJ3dYaNEphvbDc/edit?tab=t.0)
 
 Tasks and ORK for each year
